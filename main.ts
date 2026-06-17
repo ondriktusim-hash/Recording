@@ -19,7 +19,7 @@ input.onLogoEvent(TouchButtonEvent.Released, function () {
 })
 input.onButtonPressed(Button.B, function () {
     if (record.audioStatus(record.AudioStatus.Playing)) {
-        strip.showColor(neopixel.colors(NeoPixelColors.Green))
+        strip.showColor(neopixel.colors(NeoPixelColors.Yellow))
         basic.showLeds(`
             . . . . .
             . . . . #
